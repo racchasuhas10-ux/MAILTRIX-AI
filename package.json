@@ -20,6 +20,7 @@
     "lucide-react": "^0.468.0",
     "react": "latest",
     "react-dom": "latest",
-    "vite": "latest"
+    "vite": "latest",
+    "express-session": "^1.18.2"
   }
 }
