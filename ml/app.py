@@ -8,7 +8,7 @@ import re
 app = FastAPI(title="Mailtrix AI Spam Detection API")
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173"],
+    allow_origins=[     "http://localhost:5173",     "https://mailtrix-ai.vercel.app" ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
