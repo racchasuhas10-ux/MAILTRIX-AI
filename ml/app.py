@@ -15,8 +15,8 @@ app.add_middleware(
 )
 
 # Load trained ML components
-model = joblib.load("ml/spam_classifier.pkl")
-tfidf = joblib.load("ml/tfidf_vectorizer.pkl")
+model = joblib.load("spam_classifier.pkl")
+tfidf = joblib.load("tfidf_vectorizer.pkl")
 
 
 class EmailInput(BaseModel):
